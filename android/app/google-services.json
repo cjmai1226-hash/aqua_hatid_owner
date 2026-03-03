@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "477637490747",
+    "project_id": "aqua-hatid",
+    "storage_bucket": "aqua-hatid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477637490747:android:2bbc10ae5ac357302c441e",
+        "android_client_info": {
+          "package_name": "com.devchristian.aqua_agad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "477637490747-4ot7964okkvaulurif5i1mpeqrhk0q5u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9jSdBAUCXp5prvfgZGseZE9fI2eGAh2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "477637490747-4ot7964okkvaulurif5i1mpeqrhk0q5u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477637490747:android:5384f33fe9e463e82c441e",
+        "android_client_info": {
+          "package_name": "com.devchristian.aqua_hatid_owner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "477637490747-4ot7964okkvaulurif5i1mpeqrhk0q5u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9jSdBAUCXp5prvfgZGseZE9fI2eGAh2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "477637490747-4ot7964okkvaulurif5i1mpeqrhk0q5u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
